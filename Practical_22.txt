@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 22
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concept Used:
+Concepts: 1D arrays for storing marks and finding sum, average, max, and min; 2D arrays for adding two matrices.

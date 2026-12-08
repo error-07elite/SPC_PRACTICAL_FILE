@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 5
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concept Used:
+Concepts: Variable declaration (int, float, char), const constants, valid identifier naming conventions (camelCase, snake_case), and global, local, and block scope.

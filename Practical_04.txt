@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 4
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+Concepts: Standard input and output using scanf() and printf(), character arrays for strings, and format specifiers (%s, %d, %f).

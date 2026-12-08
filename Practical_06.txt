@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 6
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+Concepts: Basic data types (int, float, double, char), type modifiers (short, long, unsigned), sizeof() operator, and arithmetic operations.

@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 23
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write a C program to find all duplicates in a given array of integers.
+
+Concept Used:
+Concepts: 1D arrays and nested loops to compare array elements and detect duplicates.

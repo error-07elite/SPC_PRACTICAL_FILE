@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 21
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Concepts: Storage classes in C: auto (local variable), static (retains value between function calls), register (stored in CPU register if available), and extern (refers to a global variable).

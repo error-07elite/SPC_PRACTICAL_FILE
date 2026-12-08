@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 20
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write user-defined functions for: (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used:
+Concepts: Function prototypes and definitions, call by value (factorial, prime check), and call by reference using pointers (swap).

@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 30
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write a menu-driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev, etc.
+
+Concept Used:
+Concepts: <string.h> functions (strlen, strcpy, strcat, strcmp, strrev) and menu-driven switch- case with do-while loop.

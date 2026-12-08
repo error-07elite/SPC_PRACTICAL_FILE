@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 16
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write a program to print the following star patterns: (a) left-aligned right triangle, and (b) right-aligned right triangle.
+
+Concept Used:
+Concepts: Nested for loops for printing rows, spaces, and '*' characters.

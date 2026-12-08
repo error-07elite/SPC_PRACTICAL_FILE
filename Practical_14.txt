@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 14
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concept Used:
+Concepts: Iterative loop to generate Fibonacci terms by adding the previous two numbers.

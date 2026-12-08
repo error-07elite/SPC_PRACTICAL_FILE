@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 1
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+Concept Used:
+Installing C compiler and setting up IDE: Concepts: Compiler installation, IDE setup, C program structure, preprocessor directives (#include), compilation flow (preprocessing, compilation, assembly, linking), and writing and running a simple C program.

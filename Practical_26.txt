@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 26
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+Concepts: struct keyword, array of structures, and accessing members with the dot (.) operator.

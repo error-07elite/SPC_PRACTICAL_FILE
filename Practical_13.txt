@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 13
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number.
+
+Concept Used:
+Concepts: while loop, modulus (%) and division (/) operators for digit extraction, and reversing a number.

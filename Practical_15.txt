@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 15
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write programs using switch-case statement: (i) to check whether an input alphabet is vowel or consonant, and (ii) to check whether a number is positive, negative, or zero.
+
+Concept Used:
+Concepts: switch-case statement with multiple case labels and break/default statements.

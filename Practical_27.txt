@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 27
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Create a program to add two distances in inches and feet using the concept of structures.
+
+Concept Used:
+Concepts: Structures in C and converting 12 inches into 1 foot after addition.

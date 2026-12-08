@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 29
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Implement a C program to store the information of five employees using both concepts: array of structures and array within a structure.
+
+Concept Used:
+Concepts: Array of structures (struct Employee emp[5]) and array within structure (char name[30], int marks[3]).

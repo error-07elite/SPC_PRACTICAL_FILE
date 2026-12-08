@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 17
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write a program to print the 6x6 multiplication table number pattern.
+
+Concept Used:
+Concepts: Nested for loops with row i and column j printing i * j in a grid.

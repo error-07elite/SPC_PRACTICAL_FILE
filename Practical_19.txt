@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 19
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Write a program to display prime numbers between intervals using a function.
+
+Concept Used:
+Concepts: Function declaration (prototype), function definition, passing arguments, return values, and prime number logic.

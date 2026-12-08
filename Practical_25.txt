@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 25
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Use the array concept to find the transpose of a matrix.
+
+Concept Used:
+Concepts: 2D arrays and swapping row and column indices (trans[j][i] = mat[i][j]).

@@ -1,0 +1,11 @@
+STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+Practical No.: 11
+Student Name: Ayan Chandel
+Roll No.: 2610990053
+Batch: 2026 | Group: G9 | Semester: 1st
+
+Aim:
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+Concepts: Entry-controlled while loop, loop counter, and sum accumulation.
